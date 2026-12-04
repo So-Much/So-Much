@@ -1,0 +1,126 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0pt}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\vline height 1.5pt width \linewidth\vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape LUU MINH NHIEU} \\ \vspace{4pt}
+    \small +84 389 145 080 $|$ \href{mailto:minhnhieu50@gmail.com}{\underline{minhnhieu50@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/nhi\%E1\%BB\%81u-minh-135541368/}{\underline{linkedin.com/in/nhieu-minh}} $|$
+    \href{https://github.com/So-Much}{\underline{github.com/So-Much}}
+\end{center}
+
+%----------SUMMARY----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Full-stack Software Engineer with \textbf{2 years} shipping production \textbf{web, mobile, and backend} features. Targeting \textbf{NestJS / React / React Native} roles; also ships \textbf{Spring Boot} and \textbf{Android} in production.
+  }}
+\end{itemize}
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: TypeScript, JavaScript, Java, Python, SQL} \\
+     \textbf{Backend}{: NestJS, Spring Boot, Node.js, Express, FastAPI, TypeORM, REST, JWT, OAuth} \\
+     \textbf{Frontend \& mobile}{: React, Expo/React Native, Flutter, Android (Java), Tailwind CSS} \\
+     \textbf{Data \& tools}{: SQL Server, MongoDB, Redis, Docker, Git, GitLab CI, Jest}
+    }}
+ \end{itemize}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Software Engineer}{Oct 2024 -- Present}
+      {Net Viet Software Solutions}{HCMC, Vietnam}
+      \resumeItemListStart
+        \resumeItem{Own factory-floor features end-to-end --- BA clarification, implementation, QA, and sprint release --- across \textbf{Android}, \textbf{Flutter}, \textbf{React}, and \textbf{Spring Boot}.}
+        \resumeItem{Built warehouse and quality-control flows: export/receipt/delivery slips, packing confirmation, and inspection wizards at \textbf{3} checkpoints with \textbf{AQL} grading, defect photos, and digital signatures.}
+        \resumeItem{Hardened concurrent barcode scanning: moved inline SQL to \textbf{stored procedures}, added \textbf{connection pooling}, removed \textbf{N+1} queries, and used queues plus uniqueness constraints to stop race conditions and duplicate records.}
+        \resumeItem{Sole developer of a \textbf{7}-dashboard executive \textbf{BI} platform (\textbf{React}/\textbf{TypeScript} + \textbf{Spring Boot}/\textbf{JPA}): \textbf{JWT} auth, hexagonal/feature-based layout, and \textbf{Docker} deployment.}
+        \resumeItem{Shipped \textbf{RFID}-to-order mapping (\textbf{Flutter} + \textbf{Spring Boot}) with quantity validation, instant alerts, and \textbf{GitLab CI}; automated \textbf{SQL Server} $\rightarrow$ \textbf{Google Sheets} reporting so ops no longer export by hand.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Side Projects}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{TripBlogger} \emph{(NestJS, Expo/React Native, TypeORM, Redis)} --- travel platform: JWT refresh rotation, Socket.IO feed, TanStack Query, marketplace. \href{https://github.com/So-Much/tripblogger}{\underline{GitHub}} \\
+    \textbf{pet\_store} \emph{(FastAPI, Express, React, MongoDB)} --- storefront plus ONNX/YOLOv8 breed recognition for \textbf{37} classes. \href{https://github.com/So-Much/pet_store}{\underline{GitHub}}
+  }}
+\end{itemize}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Ton Duc Thang University}{HCMC, Vietnam}
+      {Bachelor --- Computer Networks and Data Communications}{2021 -- 2025}
+  \resumeSubHeadingListEnd
+
+\section{Languages}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Vietnamese}{: Native} $|$ \textbf{English}{: CEFR B1 --- Aptis, British Council (Oct 2024)}
+  }}
+\end{itemize}
+
+\end{document}

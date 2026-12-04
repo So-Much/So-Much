@@ -1,0 +1,127 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0pt}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\vline height 1.5pt width \linewidth\vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape LƯU MINH NHIỀU} \\ \vspace{4pt}
+    \small +84 389 145 080 $|$ \href{mailto:minhnhieu50@gmail.com}{\underline{minhnhieu50@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/nhi\%E1\%BB\%81u-minh-135541368/}{\underline{linkedin.com/in/nhieu-minh}} $|$
+    \href{https://github.com/So-Much}{\underline{github.com/So-Much}}
+\end{center}
+
+\section{Tóm tắt}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Kỹ sư phần mềm full-stack \textbf{2 năm} triển khai tính năng production trên \textbf{web, mobile và backend}. Hướng tới vị trí \textbf{NestJS / React / React Native}; đồng thời có kinh nghiệm production với \textbf{Spring Boot} và \textbf{Android}.
+  }}
+\end{itemize}
+
+\section{Kỹ năng kỹ thuật}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Ngôn ngữ}{: TypeScript, JavaScript, Java, Python, SQL} \\
+     \textbf{Backend}{: NestJS, Spring Boot, Node.js, Express, FastAPI, TypeORM, REST, JWT, OAuth} \\
+     \textbf{Frontend \& mobile}{: React, Expo/React Native, Flutter, Android (Java), Tailwind CSS} \\
+     \textbf{Dữ liệu \& công cụ}{: SQL Server, MongoDB, Redis, Docker, Git, GitLab CI, Jest}
+    }}
+ \end{itemize}
+
+\section{Kinh nghiệm làm việc}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Kỹ sư phần mềm}{Tháng 10/2024 -- Hiện tại}
+      {Giải pháp và dịch vụ phần mềm Nét Việt}{TP. Hồ Chí Minh}
+      \resumeItemListStart
+        \resumeItem{Phụ trách tính năng nhà máy end-to-end --- làm rõ BA, lập trình, QA và release theo sprint --- trên \textbf{Android}, \textbf{Flutter}, \textbf{React} và \textbf{Spring Boot}.}
+        \resumeItem{Xây luồng kho và kiểm soát chất lượng: phiếu xuất/nhận/giao, xác nhận đóng gói, và wizard kiểm tra tại \textbf{3} điểm với đánh giá \textbf{AQL}, ảnh lỗi và ký số.}
+        \resumeItem{Cứng hóa quét barcode đồng thời: chuyển SQL inline sang \textbf{stored procedure}, thêm \textbf{connection pooling}, loại \textbf{N+1}, dùng queue và ràng buộc chống trùng để hết race condition và bản ghi trùng.}
+        \resumeItem{Lập trình viên duy nhất của nền tảng \textbf{BI} \textbf{7} dashboard (\textbf{React}/\textbf{TypeScript} + \textbf{Spring Boot}/\textbf{JPA}): xác thực \textbf{JWT}, kiến trúc hexagonal/feature-based, triển khai \textbf{Docker}.}
+        \resumeItem{Làm mapping \textbf{RFID} $\rightarrow$ đơn hàng (\textbf{Flutter} + \textbf{Spring Boot}) kèm validate số lượng, cảnh báo tức thời và \textbf{GitLab CI}; tự động hóa báo cáo \textbf{SQL Server} $\rightarrow$ \textbf{Google Sheets} thay cho xuất tay.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Dự án cá nhân}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{TripBlogger} \emph{(NestJS, Expo/React Native, TypeORM, Redis)} --- nền tảng du lịch: JWT refresh rotation, bảng tin Socket.IO, TanStack Query, marketplace. \href{https://github.com/So-Much/tripblogger}{\underline{GitHub}} \\
+    \textbf{pet\_store} \emph{(FastAPI, Express, React, MongoDB)} --- storefront kèm nhận diện giống ONNX/YOLOv8 cho \textbf{37} lớp. \href{https://github.com/So-Much/pet_store}{\underline{GitHub}}
+  }}
+\end{itemize}
+
+\section{Học vấn}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Trường Đại học Tôn Đức Thắng}{TP. Hồ Chí Minh}
+      {Cử nhân --- Mạng máy tính và truyền thông dữ liệu}{2021 -- 2025}
+  \resumeSubHeadingListEnd
+
+\section{Ngoại ngữ}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Tiếng Việt}{: Bản ngữ} $|$ \textbf{Tiếng Anh}{: B1 (CEFR) / Bậc 3/6 --- Aptis, British Council (10/2024)}
+  }}
+\end{itemize}
+
+\end{document}

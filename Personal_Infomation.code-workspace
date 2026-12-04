@@ -1,0 +1,41 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../NVSOFT/dvt-visualize"
+		},
+		{
+			"path": "../NVSOFT/garment-productivity-mobile-qa"
+		},
+		{
+			"path": "../NVSOFT/germent-productivity"
+		},
+		{
+			"path": "../NVSOFT/hi-garment-android"
+		},
+		{
+			"path": "../NVSOFT/hi-garment-synch-data"
+		},
+		{
+			"path": "../NVSOFT/hi-smartview"
+		},
+		{
+			"path": "../NVSOFT/hi-smartview-server"
+		},
+		{
+			"path": "../NVSOFT/tv_visualization"
+		},
+		{
+			"path": "../../TDTU_Files/Projects/pet_store"
+		},
+		{
+			"path": "../../tripblogger"
+		},
+		{
+			"path": "../SE_Mastery"
+		}
+	],
+	"settings": {}
+}

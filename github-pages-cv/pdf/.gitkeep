@@ -1,0 +1,9 @@
+# Place compiled PDFs here:
+#   Experience_en.pdf
+#   Experience_vi.pdf
+#   Project_en.pdf
+#   Project_vi.pdf
+#
+# Compile from parent folder:
+#   pdflatex Experience_en.tex
+#   (or use Overleaf)

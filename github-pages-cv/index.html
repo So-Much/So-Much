@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV / Resume — Luu Minh Nhieu — Full-Stack Software Engineer">
+  <title>Luu Minh Nhiều · CV</title>
+  <style>
+    :root {
+      --gradient-start: #667eea;
+      --gradient-end: #764ba2;
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-hover: #1c2128;
+      --border: #30363d;
+      --text: #e6edf3;
+      --text-muted: #8b949e;
+      --accent: #667eea;
+      --shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --surface: #ffffff;
+        --surface-hover: #f3f4f6;
+        --border: #d0d7de;
+        --text: #1f2328;
+        --text-muted: #656d76;
+        --shadow: 0 8px 24px rgba(102, 126, 234, 0.12);
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+      padding: 3.5rem 1.5rem 4.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 80%, rgba(255,255,255,0.08) 0%, transparent 50%),
+                  radial-gradient(circle at 80% 20%, rgba(255,255,255,0.06) 0%, transparent 40%);
+      pointer-events: none;
+    }
+
+    .hero-inner { position: relative; max-width: 720px; margin: 0 auto; }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 5vw, 2.5rem);
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero .name-vi {
+      font-size: clamp(1rem, 3vw, 1.15rem);
+      color: rgba(255, 255, 255, 0.85);
+      font-weight: 400;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero .title {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: rgba(255, 255, 255, 0.92);
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      justify-content: center;
+    }
+
+    .hero-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.9rem;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .hero-links a:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-1px);
+    }
+
+    main {
+      max-width: 960px;
+      margin: -2rem auto 3rem;
+      padding: 0 1.25rem;
+      position: relative;
+    }
+
+    .intro {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.75rem;
+      box-shadow: var(--shadow);
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .intro strong { color: var(--text); }
+
+    .section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s, transform 0.2s, background 0.2s;
+    }
+
+    .card:hover {
+      border-color: var(--gradient-start);
+      background: var(--surface-hover);
+      transform: translateY(-2px);
+    }
+
+    .card-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .badge-exp { background: rgba(102, 126, 234, 0.15); color: var(--gradient-start); }
+    .badge-proj { background: rgba(118, 75, 162, 0.15); color: var(--gradient-end); }
+
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      letter-spacing: -0.01em;
+    }
+
+    .card .lang {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .card .desc {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      flex: 1;
+      margin-bottom: 1.25rem;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+
+    .notice {
+      margin-top: 2rem;
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .notice code {
+      background: rgba(102, 126, 234, 0.1);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.25rem 2.5rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Luu Minh Nhieu</h1>
+      <p class="name-vi">Lưu Minh Nhiều</p>
+      <p class="title">Full-Stack Software Engineer</p>
+      <nav class="hero-links" aria-label="Contact links">
+        <a href="https://github.com/So-Much" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/nhi%E1%BB%81u-minh-135541368/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:minhnhieu50@gmail.com">Email</a>
+        <a href="https://github.com/So-Much/So-Much" target="_blank" rel="noopener">Profile README</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro">
+      Two English resumes: <strong>Experience</strong> leads with professional work;
+      <strong>Projects</strong> leads with TripBlogger and pet_store.
+    </p>
+
+    <p class="section-label">Resume</p>
+
+    <div class="cards">
+
+      <article class="card">
+        <span class="card-badge badge-exp">Experience</span>
+        <h2>Experience</h2>
+        <p class="lang">English</p>
+        <p class="desc">Professional work at Net Viet, then selected projects. Suited to roles that value production delivery on Java, Spring Boot, Android, or Flutter.</p>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="./pdf/Experience_en.pdf" target="_blank" rel="noopener">View PDF</a>
+          <a class="btn btn-secondary" href="./pdf/Experience_en.pdf" download="Luu_Minh_Nhieu_Experience.pdf">Download</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="card-badge badge-proj">Projects</span>
+        <h2>Projects</h2>
+        <p class="lang">English</p>
+        <p class="desc">TripBlogger (in active development) and pet_store, with a concise work summary. Suited to NestJS, React, and React Native roles.</p>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="./pdf/Project_en.pdf" target="_blank" rel="noopener">View PDF</a>
+          <a class="btn btn-secondary" href="./pdf/Project_en.pdf" download="Luu_Minh_Nhieu_Projects.pdf">Download</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      © 2026 Luu Minh Nhieu ·
+      <a href="https://github.com/So-Much">@So-Much</a> ·
+      Ho Chi Minh City, Vietnam
+    </p>
+  </footer>
+
+</body>
+</html>

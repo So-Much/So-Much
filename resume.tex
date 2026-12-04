@@ -1,0 +1,132 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\vline height 1.5pt width \linewidth\vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape NGUYEN VAN A} \\ \vspace{4pt}
+    \small +84 123 456 789 $|$ \href{mailto:email@example.com}{\underline{email@example.com}} $|$ 
+    \href{https://linkedin.com/in/username}{\underline{linkedin.com/in/username}} $|$
+    \href{https://github.com/username}{\underline{github.com/username}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University Name}{HCMC, Vietnam}
+      {Bachelor of Science in Computer Science / Software Engineering}{2021 -- 2025}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, C\#, JavaScript, TypeScript, SQL, HTML/CSS} \\
+     \textbf{Frameworks/Libraries}{: Spring Boot, ASP.NET Core, React, Vite, Tailwind CSS, Android SDK} \\
+     \textbf{Tools \& Databases}{: Git, Docker, PostgreSQL, SQL Server, Redis, Postman, Cursor} \\
+     \textbf{Architecture \& Methodologies}{: RESTful APIs, Microservices, MVC, Agile/Scrum, CI/CD}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer Intern / Developer}{Jan 2025 -- Present}
+      {Company Name}{HCMC, Vietnam}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented RESTful APIs using \textbf{Spring Boot} and \textbf{PostgreSQL} for managing internal workflows, reducing API latency by 25\%.}
+        \resumeItem{Developed responsive frontend interfaces with \textbf{React}, \textbf{TypeScript}, and \textbf{Tailwind CSS}, improving user engagement and page load times.}
+        \resumeItem{Optimized complex SQL queries and database indexes, handling high-volume datasets efficiently.}
+        \resumeItem{Collaborated with cross-functional teams in an Agile environment to deliver bi-weekly sprint releases.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Garment Productivity Mobile App} $|$ \emph{Android, Java, REST API, SQLite}}{2025}
+          \resumeItemListStart
+            \resumeItem{Built a mobile management application tracking factory worker productivity and warehouse inventory in real-time.}
+            \resumeItem{Integrated local database caching using SQLite/Room for seamless offline data synchronization.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\textbf{Enterprise Resource Management Web App} $|$ \emph{React, Spring Boot, SQL Server}}{2024}
+          \resumeItemListStart
+            \resumeItem{Architected a full-stack Web Application utilizing React (Vite) and Spring Boot with JWT authentication.}
+            \resumeItem{Implemented Feature-Driven Design pattern to maintain scalable and modular code structure.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\end{document}
